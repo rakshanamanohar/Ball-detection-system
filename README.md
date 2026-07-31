@@ -56,7 +56,11 @@ Ball-Detection-System/
 
 
 
-<img width="1307" alt="Ball Detection Demo" src="https://github.com/user-attachments/assets/405fd656-76a4-47ba-8daa-dc3a5d03b33a" />
+
+
+
+<img width="1481" alt="Ball Detection System Demo" src="https://github.com/user-attachments/assets/274ded30-d541-49e5-bd73-fa9867040afc" />
+
 
 
 
